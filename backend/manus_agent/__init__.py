@@ -1,0 +1,2 @@
+"""Manus-style backend package."""
+
